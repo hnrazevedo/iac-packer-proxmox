@@ -1,0 +1,21 @@
+template_name = ""
+template_description = ""
+
+pm_url = ""
+pm_node = ""
+pm_username = ""
+pm_token = ""
+
+pm_iso_file = ""
+pm_iso_checksum = ""
+
+ssh_username = ""
+ssh_password = ""
+ssh_host = ""
+
+vm_id = 1000
+vm_mem_size = 2048
+vm_cpu_num = 1
+vm_root_disk_size = "50G"
+
+version = ""
